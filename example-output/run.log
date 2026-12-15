@@ -1,0 +1,7 @@
+Run BoRkSZH8DLm4D9Inc finished with status SUCCEEDED
+Wrote 3 rows to example-output/financials.csv
+
+ticker period end            revenue       yoy   net margin
+AAPL   2024-09-28    391,035,000,000       n/a        24.0%
+AAPL   2025-09-27    416,161,000,000     +6.4%        26.9%
+AAPL   2026-09-26    478,834,000,000    +15.1%        27.6%
